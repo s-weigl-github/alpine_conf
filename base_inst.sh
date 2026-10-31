@@ -93,6 +93,7 @@ install_dev_tools(){
   #
   apk add \
     git \
+    tig \
     gcc \
     g++ \
     flex \
