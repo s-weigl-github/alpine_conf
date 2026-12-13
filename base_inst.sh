@@ -163,6 +163,7 @@ install_graphic_tools(){
     gv \
     a2ps \
     menu \
+    tmux \
     groff \
     screen \
     dialog \
